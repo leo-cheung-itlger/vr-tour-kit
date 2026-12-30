@@ -1,0 +1,12 @@
+enabled=1
+fly_enabled=1
+player_input=1
+relative_mouse=1
+mouse_pitch_enabled=0
+mouse_sync_enabled=1
+snap_turn_deg=0
+quest_75_72=1
+quest_screen_pct=90
+quest_max_fps=144
+desktop_spectator=1
+fly_speed=350
